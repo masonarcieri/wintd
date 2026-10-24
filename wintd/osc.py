@@ -90,6 +90,7 @@ class ChannelSender:
 
     def send(self, values):
         raw = np.asarray(values, dtype=">f4").tobytes()
+        print(len(values), "values ->", self.target)
         for a, b in self.chunks:
             parts = [BUNDLE]
             for i in range(a, b):
