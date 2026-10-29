@@ -23,7 +23,7 @@ def parse(argv=None):
     ap.add_argument("--num-hands", type=int, default=2)
     ap.add_argument("--pose-model", choices=("lite", "full"), default="lite")
     ap.add_argument("--depth-size", type=int, default=518)
-    ap.add_argument("--smoothing", type=float, default=0.8)
+    ap.add_argument("--smoothing", type=float, default=0.5)
     ap.add_argument("--world", action="store_true")
     ap.add_argument("--pixel", action="store_true")
     ap.add_argument("--no-overlay", action="store_true")
