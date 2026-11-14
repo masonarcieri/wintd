@@ -116,7 +116,6 @@ class Camera(Source):
                 time.sleep(0.005)
                 continue
             fails = 0
-            time.sleep(0.001)
             if self.mirror:
                 img = cv2.flip(img, 1)
             self.publish(img)
