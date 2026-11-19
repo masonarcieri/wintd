@@ -4,7 +4,7 @@ import numpy as np
 
 
 class OneEuro:
-    def __init__(self, min_cutoff=1.2, beta=0.1, d_cutoff=1.0):
+    def __init__(self, min_cutoff=1.2, beta=0.04, d_cutoff=1.0):
         self.min_cutoff = min_cutoff
         self.beta = beta
         self.d_cutoff = d_cutoff
