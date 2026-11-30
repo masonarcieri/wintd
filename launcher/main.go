@@ -21,7 +21,7 @@ import (
 )
 
 const (
-	repoZip     = "https://codeload.github.com/intrapersonal/wintd/zip/refs/heads/main"
+	repoZip     = "https://codeload.github.com/masonarcieri/wintd/zip/refs/heads/main"
 	appletdTox  = "https://github.com/ojrgb/appletd/raw/main/appletd.tox"
 	appletdRepo = "https://github.com/ojrgb/appletd"
 	pyEmbed     = "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip"
