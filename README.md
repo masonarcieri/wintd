@@ -4,7 +4,13 @@ hands, face, pose, body masks and depth for touchdesigner on windows. runs in it
 
 ## install
 
-1. download `wintd.tox` from this repo
+grab everything from the [latest release](../../releases/latest).
+
+**easy way:** download `universal.exe` and run it. it opens a page in your browser and sets up wintd for you (on a mac it sets up appletd instead). windows will warn you since it isn't signed, click More info → Run anyway
+
+**by hand:**
+
+1. download `wintd.tox` from the release
 2. drag it into your project
 3. on the **wintd** page press **Install**. first time takes a few minutes, it grabs its own python and models into `%LOCALAPPDATA%\wintd` and never touches your python or your td install
 4. turn on **Active**
@@ -56,7 +62,7 @@ streams turn on and off live, no restart. every stream is off until you turn it 
 
 ## examples
 
-in `examples/`, each one is a .toe you can open and pick apart.
+in `examples/`, or grab `wintd-examples.zip` from the release. each one is a .toe you can open and pick apart.
 
 1. **paint**: point your left hand at anything in the room, a loupe shows what you're aiming at with the hex code, pinch to grab that color. pinch with your right hand to draw. both fists clears
 2. **synth**: right hand height picks one of 8 notes, pinch plays it, left hand fingers pick the chord. comes with `sheet.html`, a little flippable song sheet. easy mode shows numbers, musician mode shows the actual staff
