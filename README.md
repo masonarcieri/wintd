@@ -1,6 +1,6 @@
 # wintd
 
-hands, face, pose, body masks and depth for touchdesigner on windows. runs in its own process so your project keeps its framerate, and installs itself with one button.
+(inspired by ojrgb's [appletd](https://github.com/ojrgb/appletd) for Mac's using native NN's, love his content!) hands, face, pose, body masks and depth for touchdesigner on windows. runs in its own process so your project keeps its framerate, and installs itself with one button.
 
 ## install
 
